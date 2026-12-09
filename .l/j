@@ -1,2 +1,3 @@
 261117 s00 dx:q1-6 x:002/pow+base 005/payback 011/- 013/- 015/fp+scale 008/bankrate 018/- 020/mtest
 261118 s01 c:003-005 x:005/payback-relapse(x365) 004/npv-as-ret 005/interp-dir 005/irr-vs-roi ok:003 004 n:done f:step
+261209 s02 c:002-005 x:005/irr-as-out÷in 005/disc-mult+1yr ok:003 005/def 005/hurdle 002/fv 002/ear n:pending f:no-arith-drills
